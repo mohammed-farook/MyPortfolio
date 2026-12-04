@@ -10,7 +10,7 @@ const Facts = () => {
   const [clients, setClients] = useState(0);
   useEffect(() => {
     const timeOutId = setTimeout(() => {
-      setExperience(1);
+      setExperience(2);
       setProject(10);
       setClients(100);
     }, 2000);

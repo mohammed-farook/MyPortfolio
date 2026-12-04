@@ -13,6 +13,10 @@ import {
   project4,
   project5,
   project6,
+  project7,
+  project8,
+  project9,
+  project10,
   profile3,
   profile4,
   profile5,
@@ -26,7 +30,7 @@ import {
   bootstrap,
   react,
   java,
-  postgresql,
+  flutter,
   canva,
   illustrator,
   photoshop,
@@ -35,6 +39,10 @@ import {
   emailicon,
   messengericon,
   whatsappicon,
+  mui,
+  mysql,
+  redux,
+  api,
 } from "./assets";
 
 export const menu = [
@@ -75,6 +83,114 @@ export const services = [
 ];
 
 export const projects = [
+  {
+    title: "SaaS Application",
+    image: project8, // Replace with your BusNBox project image
+    category: "Web Applications",
+    description: `A modular, cloud-based SaaS business management platform designed to centralize and streamline core business operations through a unified system. It provides comprehensive modules for managing users, roles, menus, documents, and workflows, with Role-Based Access Control (RBAC) to ensure secure and controlled access. Focused on intuitive UI/UX, the platform features responsive layouts, reusable components, dynamic data management, and scalable frontend architecture. It delivers a consistent user experience, improves workflow efficiency, and simplifies complex business processes across devices.`,
+    demoLink: "https://google.com/",
+    stacks: [
+      {
+        name: "React.js",
+        logo: react,
+      },
+      {
+        name: "Java",
+        logo: java,
+      },
+      {
+        name: "MySQL",
+        logo: mysql,
+      },
+      {
+        name: "JavaScript",
+        logo: javascript,
+      },
+      {
+        name: "Material UI",
+        logo: mui,
+      },
+      {
+        name: "Tailwind CSS",
+        logo: tailwind,
+      },
+      {
+        name: "Redux Toolkit",
+        logo: redux,
+      },
+      {
+        name: "REST API",
+        logo: api,
+      },
+    ],
+  },
+  {
+    title: "Expense Book - Full Flow Design",
+    image: project7,
+    category: "UI/UX",
+    description: `Expense Book is a personal finance app design that helps users track income, 
+                  record daily expenses, and manage budgets with ease. The full flow covers onboarding, 
+                  login, dashboard overview, adding transactions, category management, monthly reports, 
+                  and spending insights. It emphasizes a clean interface, quick data entry, visual charts, 
+                  and smooth navigation for better financial decisions.`,
+    demoLink: "https://google.com/",
+    stacks: [
+      {
+        name: "Figma",
+        logo: figma,
+      },
+      {
+        name: "Adobe Illustrator",
+        logo: illustrator,
+      },
+      {
+        name: "Framer",
+        logo: framer,
+      },
+    ],
+  },
+  {
+    title: "Code Craft - Interactive Code Editor",
+    image: project9,
+    category: "Web Applications",
+    description: `Code Craft is an interactive online code editor where developers can write, run, and share code snippets in the browser. It features a clean editor interface, a dedicated snippets page for browsing and sharing code, and a responsive layout that works across devices. Built for developers, it focuses on speed, simplicity, and a smooth coding experience.`,
+    demoLink: "https://code-craft-chi-sand.vercel.app/snippets",
+    stacks: [
+      {
+        name: "React.js",
+        logo: react,
+      },
+      {
+        name: "JavaScript",
+        logo: javascript,
+      },
+      {
+        name: "Tailwind CSS",
+        logo: tailwind,
+      },
+    ],
+  },
+  {
+    title: "Remote Interview Platform",
+    image: project10,
+    category: "Web Applications",
+    description: `Remote Interview Platform is a web application that helps companies and candidates conduct interviews online. It provides a dashboard to schedule and manage interviews, organize candidates, and keep the hiring process in one place. Built with a clean, responsive interface, it simplifies communication between interviewers and candidates and makes remote hiring faster and more efficient.`,
+    demoLink: "https://remote-interview-platform-ivory.vercel.app/dashboard",
+    stacks: [
+      {
+        name: "React.js",
+        logo: react,
+      },
+      {
+        name: "JavaScript",
+        logo: javascript,
+      },
+      {
+        name: "Tailwind CSS",
+        logo: tailwind,
+      },
+    ],
+  },
   {
     title: "Real Estate Development",
     image: project1,
@@ -294,16 +410,6 @@ export const skills = [
     title: "Full Stack Development",
     data: [
       {
-        skill: "HTML",
-        level: "Experienced",
-        logo: html,
-      },
-      {
-        skill: "CSS",
-        level: "Experienced",
-        logo: css,
-      },
-      {
         skill: "JavaScript",
         level: "Experienced",
         logo: javascript,
@@ -325,13 +431,28 @@ export const skills = [
       },
       {
         skill: "Java",
-        level: "Experienced",
+        level: "Intermediate",
         logo: java,
       },
       {
-        skill: "PostgreSQL",
-        level: "Experienced",
-        logo: postgresql,
+        skill: "MySQL",
+        level: "Intermediate",
+        logo: mysql,
+      },
+      {
+        skill: "API",
+        level: "Intermediate",
+        logo: api,
+      },
+      {
+        skill: "Redux",
+        level: "Intermediate",
+        logo: redux,
+      },
+      {
+        skill: "Flutter",
+        level: "Beginner",
+        logo: flutter,
       },
     ],
   },

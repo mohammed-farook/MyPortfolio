@@ -21,7 +21,7 @@ const Footer = () => {
         </ul>
         <SocialHandles/>
         <div className='copyright'>
-          <h3>Copyright &copy; All right reserved - | 2024</h3>
+          <h3>Copyright &copy; All right reserved - | 2026</h3>
           <p className='text__muted'> Built with love by Mohammed Farook Imran </p>
         </div>
         <div className='base__logo'>

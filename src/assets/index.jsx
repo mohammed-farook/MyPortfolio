@@ -14,6 +14,10 @@ export { default as project3 } from "./pro-3.png";
 export { default as project4 } from "./pro-4.png";
 export { default as project5 } from "./pro-5.png";
 export { default as project6 } from "./pro-6.png";
+export { default as project7 } from "./project7.jpeg";
+export { default as project8 } from "./project8.png";
+export { default as project9 } from "./project9.png";
+export { default as project10 } from "./project10.png";
 
 //Icons export
 export { default as figma } from "./icons/figma.svg";
@@ -36,3 +40,8 @@ export { default as gsap } from "./icons/gsap-greensock.svg";
 export { default as emailicon } from "./icons/email.png";
 export { default as messengericon } from "./icons/messenger.png";
 export { default as whatsappicon } from "./icons/whatsapp.png";
+export { default as mui } from "./icons/material-ui-svgrepo-com.svg";
+export { default as mysql } from "./icons/mysql-svgrepo-com.svg";
+export { default as redux } from "./icons/redux-svgrepo-com.svg";
+export { default as api } from "./icons/api-svgrepo-com.svg";
+export { default as flutter } from "./icons/flutter-svgrepo-com.svg";
